@@ -12,8 +12,6 @@ Profissional de **Logística** e estudante de Análise e Desenvolvimento de Sist
 ![](https://streak-stats.demolab.com/?user=arthurmiguel64&theme=gotham&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=arthurmiguel64&theme=gotham&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=arthurmiguel64&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
